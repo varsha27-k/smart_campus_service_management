@@ -1,0 +1,7 @@
+ALTER TABLE requests
+  ADD COLUMN student_name VARCHAR(100) NULL AFTER student_id,
+  ADD COLUMN usn VARCHAR(20) NULL AFTER student_name;
+
+ALTER TABLE users
+  ADD COLUMN phone VARCHAR(15) NULL,
+  ADD COLUMN pref_notifications TINYINT(1) NOT NULL DEFAULT 1;
