@@ -1,13 +1,14 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Smart Campus Service Management System - API",
+  "main": "src/server.js",
   "scripts": {
-   "init-db": "node src/config/initDb.js",
-   "dev": "nodemon src/server.js",
-   "test": "echo \"Error: no test specified\" && exit 1"
-},
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init-db": "node src/config/initDb.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -25,4 +26,3 @@
     "nodemon": "^3.1.14"
   }
 }
-
